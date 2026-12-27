@@ -7,6 +7,9 @@ on:
     - cron: "0 8 * * *"
   workflow_dispatch: {}  # позволяет запускать вручную кнопкой "Run workflow"
 
+permissions:
+  contents: read
+
 jobs:
   send-reminders:
     runs-on: ubuntu-latest
