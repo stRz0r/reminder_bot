@@ -66,7 +66,3 @@ It can also be triggered manually from the GitHub Actions tab using the `workflo
 - Personal reminder configuration is kept separate from the source code.
 - The workflow uses read-only repository permissions.
 - No credentials should be committed to the repository.
-
-## License
-
-MIT
