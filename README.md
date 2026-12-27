@@ -39,17 +39,7 @@ Configure the following repository secrets:
 |---|---|
 | `TELEGRAM_BOT_TOKEN` | Telegram bot API token |
 | `TELEGRAM_CHAT_ID` | Telegram chat ID where reminders are delivered |
-| `REMINDERS_JSON` | JSON array containing reminder dates and message texts |
 
-Example `REMINDERS_JSON`:
-
-```json
-[
-  [5, "Pay mobile bill"],
-  [5, "Pay home internet bill"],
-  [16, "Submit utility meter readings"],
-  [20, "Pay monthly service bill"]
-]
 ```
 
 Each reminder consists of a day of the month and a message.
